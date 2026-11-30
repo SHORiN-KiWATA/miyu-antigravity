@@ -11,6 +11,8 @@ author = "SHORiN-KiWATA"
 upstream = "https://github.com/SHORiN-KiWATA/miyu-antigravity"
 license = "AGPL-3.0-or-later"
 icon = "rocket"
+# 包自带的图标：Antigravity 官网的 apple-touch-icon（180×180 PNG），设置页「模型」里这家供应商画它；商标归 Google，只用于辨识
+logo = "logo.png"
 # 带本机程序；进程组、信号照 Unix 写，只支持 Linux、macOS，不做 Windows（设计第十二节）。
 systems = ["linux", "macos"]
 targets = ["linux-x86_64", "linux-aarch64", "macos-aarch64"]
